@@ -16,8 +16,6 @@ The project is built using **HTML5, CSS3, and JavaScript**, without relying on a
 
 ## 📸 Screenshots
 
-Add screenshots of your application in this section after deploying the project.
-
 ### 1. Home Page
 ![Home Page](screenshots/homepage.png)
 
@@ -195,7 +193,7 @@ Through this project, I practiced:
 
 **Yojna Singh**
 
-- GitHub: [Your GitHub Profile](https://github.com/YoJu310)
+- GitHub: [YoJu310](https://github.com/YoJu310)
 
 ---
 
